@@ -112,7 +112,7 @@ Requires **macOS 14+** (Apple Silicon or Intel) and **Xcode (Swift 6)** with **B
 ### 1. Build & Test from Source
 
 ```bash
-git clone https://github.com/eeschimosu/aerofractal.git
+git clone https://github.com/eschimos/aerofractal.git
 cd aerofractal
 
 # Compile debug CLI (.debug/aerofractal) and server (.debug/AeroFractalApp)
@@ -150,7 +150,7 @@ To build a universal (`arm64` + `x86_64`) release app bundle and CLI in `.releas
   --issuer-path "/path/to/issuer-id.txt"
 ```
 
-> **Prebuilt DMG & Homebrew Cask:** Universal notarized DMG packaging (`script/notarize-dmg.sh`) and the Homebrew Cask release pack ([`docs/RELEASE_PACK.md`](docs/RELEASE_PACK.md)) are ready; binary downloads will be published on the [GitHub Releases](https://github.com/eeschimosu/aerofractal/releases) page once `v1.0.0` is tagged.
+> **Prebuilt DMG & Homebrew Cask:** Universal notarized DMG packaging (`script/notarize-dmg.sh`) and the Homebrew Cask release pack ([`docs/RELEASE_PACK.md`](docs/RELEASE_PACK.md)) are ready; binary downloads will be published on the [GitHub Releases](https://github.com/eschimos/aerofractal/releases) page once `v1.0.0` is tagged.
 
 ### 3. First-Run Setup & Switching from AeroSpace
 

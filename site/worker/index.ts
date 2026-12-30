@@ -91,10 +91,10 @@ function buildLlmsTxt(siteOrigin: string): string {
 
 ## Install from source
 
-MIT open source: https://github.com/eeschimosu/aerofractal. There is no prebuilt download; you build it on your own Mac. Needs macOS 14 or later (Apple silicon or Intel), Xcode with Swift 6, and Bash 5.
+MIT open source: https://github.com/eschimos/aerofractal. There is no prebuilt download; you build it on your own Mac. Needs macOS 14 or later (Apple silicon or Intel), Xcode with Swift 6, and Bash 5.
 
 \`\`\`bash
-git clone https://github.com/eeschimosu/aerofractal.git
+git clone https://github.com/eschimos/aerofractal.git
 cd aerofractal
 ./build-debug.sh
 .debug/AeroFractalApp

@@ -14,7 +14,7 @@ Launch texts for Show HN, Product Hunt and Reddit are in [LAUNCH_PACK.md](LAUNCH
 | Guide | `https://aerofractal.iglustar.io/guide` |
 | Commands | `https://aerofractal.iglustar.io/commands` |
 | Privacy | `https://aerofractal.iglustar.io/privacy` |
-| Source | `https://github.com/eeschimosu/aerofractal` |
+| Source | `https://github.com/eschimos/aerofractal` |
 | Licence and price | MIT, free |
 | Requires | macOS 14 or later, Apple silicon or Intel |
 | Category | Window management, menu bar, utilities |
@@ -46,7 +46,7 @@ Limit 20. In use: `aerospace`, `macos`, `productivity`, `swift`, `tiling-window-
 Add: `macos-app` (7,033 repositories), `menubar` (6,537), `swift6` (783), `yabai` (225, justified by the converter).
 
 ```bash
-gh repo edit eeschimosu/aerofractal --add-topic macos-app,menubar,swift6,yabai
+gh repo edit eschimos/aerofractal --add-topic macos-app,menubar,swift6,yabai
 ```
 
 ## 2. awesome-mac (`jaywcjlove/awesome-mac`)
@@ -56,7 +56,7 @@ gh repo edit eeschimosu/aerofractal --add-topic macos-app,menubar,swift6,yabai
 - Follows the format AeroSpace already uses there.
 
 ```markdown
-* [aerofractal](https://github.com/eeschimosu/aerofractal) - Window manager where windows float until you dock them. [![][OSS]](https://github.com/eeschimosu/aerofractal) ![][FREE]
+* [aerofractal](https://github.com/eschimos/aerofractal) - Window manager where windows float until you dock them. [![][OSS]](https://github.com/eschimos/aerofractal) ![][FREE]
 ```
 
 Pull request title: `Add aerofractal to Window Management`
@@ -71,7 +71,7 @@ Edit `applications.json` only, in alphabetical order by title. The description e
 {
   "short_description": "Window manager where windows float until you dock them, with a zooming camera in place of workspaces.",
   "categories": ["window-management", "menubar", "utilities"],
-  "repo_url": "https://github.com/eeschimosu/aerofractal",
+  "repo_url": "https://github.com/eschimos/aerofractal",
   "title": "aerofractal",
   "icon_url": "https://aerofractal.iglustar.io/icon.png",
   "screenshots": ["https://aerofractal.iglustar.io/og-image.png"],
@@ -135,13 +135,13 @@ Sign in with GitHub. The free listing has a nofollow link. A launch slot costs $
 
 Use Add App. It needs a direct link to a `.dmg`, `.zip` or `.pkg`, and staff review each entry.
 
-- **Download:** `https://github.com/eeschimosu/aerofractal/releases/download/v1.0.0/AeroFractal-v1.0.0.dmg` (does not exist until the release is published)
+- **Download:** `https://github.com/eschimos/aerofractal/releases/download/v1.0.0/AeroFractal-v1.0.0.dmg` (does not exist until the release is published)
 - **Requirements:** macOS 14.0 or later
 - **Description:** use the medium text above.
 
 ## 9. Homebrew
 
-- **Own tap:** no popularity bar. Tell people the full name, `brew install --cask eeschimosu/tap/aerofractal`, because Homebrew 6 asks for trust per tap and the full name covers this cask only.
+- **Own tap:** no popularity bar. Tell people the full name, `brew install --cask eschimos/tap/aerofractal`, because Homebrew 6 asks for trust per tap and the full name covers this cask only.
 - **Official cask:** a cask submitted by its author needs 90 forks, 90 watchers or 225 stars, a repository at least 30 days old, and a build that passes Gatekeeper. Earliest date by age: 21 January 2027.
 
 The cask file is in [RELEASE_PACK.md](RELEASE_PACK.md).
@@ -156,7 +156,7 @@ The cask file is in [RELEASE_PACK.md](RELEASE_PACK.md).
 >
 > It has its own bundle ID, socket and config path, so both can be installed, and `scripts/wm-switch` in the repository switches between them. There is a page that shows what an AeroSpace config turns into, including what it can’t keep: https://aerofractal.iglustar.io/config
 >
-> Source: https://github.com/eeschimosu/aerofractal
+> Source: https://github.com/eschimos/aerofractal
 
 ## 11. MacRumors forums
 
@@ -167,7 +167,7 @@ macOS Apps subforum. Needs the release. Read the forum’s self-promotion rules 
 > I made aerofractal, a free and open-source window manager for macOS 14 and later. It moves nothing when it starts. Drag a window to an edge to dock it, drag a gap to resize two windows, hold one over another to make tabs, and zoom into any part of the layout.
 >
 > Try it in the browser first: https://aerofractal.iglustar.io
-> Source: https://github.com/eeschimosu/aerofractal
+> Source: https://github.com/eschimos/aerofractal
 >
 > It is a fork of AeroSpace and keeps System Integrity Protection on.
 

@@ -1,6 +1,6 @@
 # aerofractal — macOS Release Pack & Homebrew Cask Guide
 
-This runbook covers Gate 2 distribution for **aerofractal**: building the universal macOS `.app` and CLI, Developer ID signing with Hardened Runtime + secure timestamp, Apple notarization and stapling, GitHub Release publishing, and the Homebrew Cask template for `eeschimosu/homebrew-tap`.
+This runbook covers Gate 2 distribution for **aerofractal**: building the universal macOS `.app` and CLI, Developer ID signing with Hardened Runtime + secure timestamp, Apple notarization and stapling, GitHub Release publishing, and the Homebrew Cask template for `eschimos/homebrew-tap`.
 
 > **Secrets rule:** Never commit Developer ID team IDs, App Store Connect API keys (`.p8`), key IDs, issuer UUIDs, or personal paths into the repository. Always supply them via CLI flags or environment variables at release time.
 
@@ -103,7 +103,7 @@ Native Swift 6 spatial window manager for macOS 14+ (Apple Silicon & Intel Unive
 - **DMG:** Download `AeroFractal-v1.0.0.dmg`, drag `AeroFractal.app` to `/Applications`, and optionally copy `bin/aerofractal` onto your `PATH`.
 - **Homebrew:**
   ```bash
-  brew install --cask eeschimosu/tap/aerofractal
+  brew install --cask eschimos/tap/aerofractal
   ```
 
 ### Verification
@@ -122,7 +122,7 @@ Inspect the draft release in GitHub UI, verify assets and SHA-256 sums, then pub
 
 ## 4. Homebrew Cask Template (`Casks/aerofractal.rb`)
 
-Once `v1.0.0` is published on GitHub Releases, commit the following cask to **`eeschimosu/homebrew-tap`** at `Casks/aerofractal.rb` (replacing `<DMG_SHA256>` with the exact SHA-256 from `SHA256SUMS.txt`).
+Once `v1.0.0` is published on GitHub Releases, commit the following cask to **`eschimos/homebrew-tap`** at `Casks/aerofractal.rb` (replacing `<DMG_SHA256>` with the exact SHA-256 from `SHA256SUMS.txt`).
 
 Because `AeroFractal-v1.0.0.dmg` and its bundled `AeroFractal.app` are Developer ID signed, notarized, and stapled, no `xattr -d com.apple.quarantine` workaround is required.
 
@@ -131,8 +131,8 @@ cask "aerofractal" do
   version "1.0.0"
   sha256 "<DMG_SHA256>"
 
-  url "https://github.com/eeschimosu/aerofractal/releases/download/v#{version}/AeroFractal-v#{version}.dmg",
-      verified: "github.com/eeschimosu/aerofractal/"
+  url "https://github.com/eschimos/aerofractal/releases/download/v#{version}/AeroFractal-v#{version}.dmg",
+      verified: "github.com/eschimos/aerofractal/"
   name "aerofractal"
   desc "Spatial window manager with a living Desktop tile and zooming camera"
   homepage "https://aerofractal.iglustar.io/"
@@ -161,23 +161,23 @@ end
 
 ### Local Cask Audit & Install Test (Via Tap)
 
-Add `Casks/aerofractal.rb` to your local tap checkout (`$(brew --repository eeschimosu/tap)`), then audit and test via the tap token (Homebrew disables auditing raw file paths):
+Add `Casks/aerofractal.rb` to your local tap checkout (`$(brew --repository eschimos/tap)`), then audit and test via the tap token (Homebrew disables auditing raw file paths):
 
 ```bash
-brew audit --cask --strict eeschimosu/tap/aerofractal
-brew style eeschimosu/tap/aerofractal
-brew install --cask eeschimosu/tap/aerofractal
+brew audit --cask --strict eschimos/tap/aerofractal
+brew style eschimos/tap/aerofractal
+brew install --cask eschimos/tap/aerofractal
 aerofractal --version
 brew uninstall --cask aerofractal
 ```
 
-End-user install command once `eeschimosu/homebrew-tap` is live:
+End-user install command once `eschimos/homebrew-tap` is live:
 
 ```bash
-brew tap eeschimosu/tap
+brew tap eschimos/tap
 brew install --cask aerofractal
 # or in one step:
-brew install --cask eeschimosu/tap/aerofractal
+brew install --cask eschimos/tap/aerofractal
 ```
 
 ---
@@ -187,6 +187,6 @@ brew install --cask eeschimosu/tap/aerofractal
 After publishing the GitHub Release and Homebrew Cask:
 
 1. Update `site/src/content.ts` (`RELEASE.version`, `RELEASE.file`, `RELEASE.size`, `RELEASE.sha256`) with the published DMG metadata.
-2. Update `site/src/pages/index.astro` (replace `"Not public yet."` with the direct GitHub Release DMG download button and `brew install --cask eeschimosu/tap/aerofractal` snippet).
+2. Update `site/src/pages/index.astro` (replace `"Not public yet."` with the direct GitHub Release DMG download button and `brew install --cask eschimos/tap/aerofractal` snippet).
 3. Update `site/public/llms.txt` availability line.
-4. Run `cd site && pnpm typecheck && pnpm lint && pnpm test && pnpm build`, commit with `5597952+eeschimosu@users.noreply.github.com`, push to `origin/main`, and redeploy via `CLOUDFLARE_ACCOUNT_ID="<id>" npx wrangler deploy`.
+4. Run `cd site && pnpm typecheck && pnpm lint && pnpm test && pnpm build`, commit the cutover, push to `origin/main`, and redeploy via `CLOUDFLARE_ACCOUNT_ID="<id>" npx wrangler deploy`.

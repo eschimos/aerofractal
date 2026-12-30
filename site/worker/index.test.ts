@@ -306,7 +306,7 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
 
   it('serves llms.txt with source install steps, equal to the static copy', async () => {
     const body = await (await handleRequest(new Request('https://aerofractal.iglustar.io/llms.txt'))).text();
-    expect(body).toContain('git clone https://github.com/eeschimosu/aerofractal.git');
+    expect(body).toContain('git clone https://github.com/eschimos/aerofractal.git');
     expect(body).not.toMatch(/coming soon/i);
     expect(LLMS_TXT.trim()).toBe(body.trim());
   });

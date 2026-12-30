@@ -16,7 +16,7 @@
   "links": {
     "site": "https://aerofractal.iglustar.io",
     "config": "https://aerofractal.iglustar.io/config",
-    "source": "https://github.com/eeschimosu/aerofractal"
+    "source": "https://github.com/eschimos/aerofractal"
   },
   "calendar": [
     {
@@ -125,7 +125,7 @@
       "gate": "none",
       "status": "draft",
       "body": "How it hides the resize jitter: during a move, each display shows snapshots of your windows gliding for 460 ms. The real windows are resized once, at the end. Without Screen Recording permission you see app icons glide instead.",
-      "link": "https://github.com/eeschimosu/aerofractal",
+      "link": "https://github.com/eschimos/aerofractal",
       "asset": "Slow-motion clip, 25% speed"
     },
     {
@@ -137,7 +137,7 @@
       "gate": "release",
       "status": "draft",
       "body": "aerofractal 0.5 is out. A free, MIT-licensed window manager for macOS 14 and later. Signed and notarized, Apple silicon and Intel. System Integrity Protection stays on.",
-      "link": "https://github.com/eeschimosu/aerofractal/releases",
+      "link": "https://github.com/eschimos/aerofractal/releases",
       "asset": "30 s recording on real windows",
       "note": "Post only after the release page and the download both work from a clean Mac."
     },
@@ -189,7 +189,7 @@
       "gate": "none",
       "status": "draft",
       "body": "What it does not do: no virtual workspaces, no scripting addition, no animations of the real windows. If you live in ten workspaces, AeroSpace is the better tool. If you want one big layout you can zoom through, try this.",
-      "link": "https://github.com/eeschimosu/aerofractal"
+      "link": "https://github.com/eschimos/aerofractal"
     },
     {
       "day": 10,
@@ -305,7 +305,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Drag a gap and only the two windows beside it change size. The rest of the layout stays where it was.",
-      "link": "https://github.com/eeschimosu/aerofractal",
+      "link": "https://github.com/eschimos/aerofractal",
       "asset": "10 s clip of a gap drag"
     },
     {
@@ -459,7 +459,7 @@
         "List the alternatives: AeroSpace, yabai with skhd, Amethyst.",
         "Say plainly how AI was used in writing the code."
       ],
-      "link": "https://github.com/eeschimosu/aerofractal",
+      "link": "https://github.com/eschimos/aerofractal",
       "note": "The repository must be 30 days old (21 January 2027). GUI-only posts are removed, so lead with the CLI."
     },
     {
@@ -513,7 +513,7 @@
         "648 unit tests; the website’s converter output is parsed by the app’s own config parser in one of them.",
         "What you want help with: two-display testing, older Macs, Electron apps."
       ],
-      "link": "https://github.com/eeschimosu/aerofractal",
+      "link": "https://github.com/eschimos/aerofractal",
       "note": "Use the Promotional flair. AI-written posts can get you banned, so write this one yourself."
     },
     {
@@ -525,7 +525,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Built on AeroSpace by Nikita Bobko, which did the hard parts: tiling through the Accessibility API with no SIP changes, the TOML config and the CLI. The fork notes are in UPSTREAM.md.",
-      "link": "https://github.com/eeschimosu/aerofractal"
+      "link": "https://github.com/eschimos/aerofractal"
     },
     {
       "day": 25,
@@ -561,7 +561,7 @@
       "subreddit": "r/swift",
       "title": "Animating other apps’ windows without resizing them 60 times a second",
       "body": "A window manager has to resize other apps’ windows through the Accessibility API, and each resize makes the app lay itself out again. Animating that directly stutters.\n\nWhat worked for me: put one window per display above everything, draw snapshots of the windows in Core Animation layers, animate those for 460 ms, and apply the real frames once at the end. The awkward cases were apps that round their size (terminals), apps with a minimum size, and closing a window halfway through.\n\nThe code is Swift 6 and MIT. I would like a second opinion on the settle check in the stage controller.",
-      "link": "https://github.com/eeschimosu/aerofractal",
+      "link": "https://github.com/eschimos/aerofractal",
       "note": "r/swift expects an account with history there and little self-promotion. Skip this if you do not have it."
     },
     {
@@ -632,7 +632,7 @@
       "status": "draft",
       "title": "aerofractal, one month later",
       "body": "What changed since 0.5, taken from the issues people filed. Chapters follow the closed issues. Record this only if there is something to show.",
-      "link": "https://github.com/eeschimosu/aerofractal",
+      "link": "https://github.com/eschimos/aerofractal",
       "asset": "4 min, 16:9"
     },
     {
@@ -644,7 +644,7 @@
       "gate": "release",
       "status": "draft",
       "body": "The one-month notes are up: what people reported, what is fixed, and what I decided not to do.",
-      "link": "https://github.com/eeschimosu/aerofractal/releases"
+      "link": "https://github.com/eschimos/aerofractal/releases"
     }
   ],
   "shorts": [
