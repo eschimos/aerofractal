@@ -71,8 +71,8 @@ Companion files: [SOCIAL_30D.json](SOCIAL_30D.json) (calendar and ten short vide
 
 ### Homebrew
 
-- [ ] Create `eeschimosu/homebrew-tap` with the cask from RELEASE_PACK.md. A personal tap has no popularity bar.
-- [ ] Document the full name: `brew install --cask eeschimosu/tap/aerofractal`. Homebrew 6 asks people to trust third-party taps; the full name trusts this one cask only.
+- [ ] Create `eschimos/homebrew-tap` with the cask from RELEASE_PACK.md. A personal tap has no popularity bar.
+- [ ] Document the full name: `brew install --cask eschimos/tap/aerofractal`. Homebrew 6 asks people to trust third-party taps; the full name trusts this one cask only.
 - [ ] Leave the official `homebrew/cask` for later. A cask submitted by its own author needs 90 forks, 90 watchers or 225 stars, a repository at least 30 days old, and a build that passes Gatekeeper.
 
 ### Domain and pages

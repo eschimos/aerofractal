@@ -11,7 +11,7 @@
 
 Please **do not** open a public GitHub issue for security vulnerabilities.
 
-Instead, report vulnerabilities privately via **GitHub Security Advisories** ("Security" → "Advisories" → "Report a vulnerability" on `eeschimosu/aerofractal`).
+Instead, report vulnerabilities privately via **GitHub Security Advisories** ("Security" → "Advisories" → "Report a vulnerability" on `eschimos/aerofractal`).
 
 Please include:
 - A clear description of the vulnerability and affected component (macOS app, CLI/socket, `aerofractal://` URL handler, or web worker).
