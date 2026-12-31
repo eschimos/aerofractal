@@ -3,7 +3,7 @@ import cspHashes from './scripts/csp-hashes.mjs';
 import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 
-const SITE_URL = (process.env.SITE_URL || 'https://aerofractal.iglustar.io').replace(/\/$/, '');
+const SITE_URL = (process.env.SITE_URL || 'https://aerofractal.ichimlabs.com').replace(/\/$/, '');
 
 export default defineConfig({
   site: SITE_URL,

@@ -17,11 +17,11 @@
 </p>
 
 <p align="center">
-  <a href="https://aerofractal.iglustar.io"><strong>Try the Live Interactive Playground &rarr;</strong></a>
+  <a href="https://aerofractal.ichimlabs.com"><strong>Try the Live Interactive Playground &rarr;</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://aerofractal.iglustar.io/guide">Setup Guide</a>
+  <a href="https://aerofractal.ichimlabs.com/guide">Setup Guide</a>
   &nbsp;&middot;&nbsp;
-  <a href="https://aerofractal.iglustar.io/commands">Commands &amp; URL Scheme</a>
+  <a href="https://aerofractal.ichimlabs.com/commands">Commands &amp; URL Scheme</a>
   &nbsp;&middot;&nbsp;
   <a href="LICENSE.txt">MIT License</a>
 </p>
@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <a href="https://aerofractal.iglustar.io">
+  <a href="https://aerofractal.ichimlabs.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="docs/assets/playground-dark.webp" />
       <img src="docs/assets/playground-light.webp" alt="The browser playground: Arc docked left, Finder docked right, and the Desktop between them with two floating windows" width="820" />
@@ -65,9 +65,9 @@ Most macOS tilers force a binary choice: rigid tile-everything grids that ambush
 - **Seams, tab groups & dominant-colour collapse.** Drag any gap between tiles to resize only its two neighbors. Hold a dragged window over another window's center for 400 ms to create a tab group. Windows squeezed below `collapse.below` (default `240 × 160 pt`) or an app's minimum size fold cleanly into dominant-colour app-icon tiles — click or `⌘Tab` to zoom straight in.
 - **Continuous gestures & saved views.** `⌥`-pinch anywhere (or pinch/pan on bare wallpaper) to zoom continuously and snap on release, `⌘⇧`-drag to draw a framing rectangle, click the green button to toggle float &harr; dock, and save up to 9 views per display.
 
-> **Try it in 10 seconds without installing anything:** [aerofractal.iglustar.io](https://aerofractal.iglustar.io) runs the layout engine in your browser with drag-to-dock, 400 ms tab holds, draggable seams, camera zoom, and a Light/Dark theme toggle.
+> **Try it in 10 seconds without installing anything:** [aerofractal.ichimlabs.com](https://aerofractal.ichimlabs.com) runs the layout engine in your browser with drag-to-dock, 400 ms tab holds, draggable seams, camera zoom, and a Light/Dark theme toggle.
 >
-> **Coming from AeroSpace, yabai or skhd?** [aerofractal.iglustar.io/config](https://aerofractal.iglustar.io/config) converts your config in the browser, lists every line it changed or left out, and lets you press the resulting keys on a simulated desktop before you install anything.
+> **Coming from AeroSpace, yabai or skhd?** [aerofractal.ichimlabs.com/config](https://aerofractal.ichimlabs.com/config) converts your config in the browser, lists every line it changed or left out, and lets you press the resulting keys on a simulated desktop before you install anything.
 
 ---
 
@@ -213,7 +213,7 @@ open aerofractal://everything
 open aerofractal://view/1
 ```
 
-See the full searchable command reference at [aerofractal.iglustar.io/commands](https://aerofractal.iglustar.io/commands).
+See the full searchable command reference at [aerofractal.ichimlabs.com/commands](https://aerofractal.ichimlabs.com/commands).
 
 ---
 

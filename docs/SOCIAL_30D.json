@@ -14,8 +14,8 @@
     "repo_30_days": "Needs the repository to be 30 days old, from 21 January 2027."
   },
   "links": {
-    "site": "https://aerofractal.iglustar.io",
-    "config": "https://aerofractal.iglustar.io/config",
+    "site": "https://aerofractal.ichimlabs.com",
+    "config": "https://aerofractal.ichimlabs.com/config",
     "source": "https://github.com/eschimos/aerofractal"
   },
   "calendar": [
@@ -28,7 +28,7 @@
       "gate": "none",
       "status": "draft",
       "body": "I forked AeroSpace to try one idea: the window manager moves nothing when it starts. Windows float on the Desktop until you drag one to an edge. You can try it in the browser, no install.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "15 s screen recording of the playground: drag left, drag right"
     },
     {
@@ -40,7 +40,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S01. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S01"
     },
     {
@@ -52,7 +52,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S01. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S01"
     },
     {
@@ -64,7 +64,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Switching tiling window managers usually means rewriting your config by hand. So I made a page that converts it. Paste an AeroSpace, yabai or skhd file, press the keys, download the result. It runs in the tab and uploads nothing.",
-      "link": "https://aerofractal.iglustar.io/config",
+      "link": "https://aerofractal.ichimlabs.com/config",
       "asset": "20 s recording of /config: paste, press keys, download"
     },
     {
@@ -76,7 +76,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S02. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S02"
     },
     {
@@ -88,7 +88,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S02. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S02"
     },
     {
@@ -100,7 +100,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Workspaces are the hard part of that conversion. aerofractal has one layout per display and nine saved camera views, so workspace 3 becomes view 3. The page lists every line it changed or left out, with the reason.",
-      "link": "https://aerofractal.iglustar.io/config#report",
+      "link": "https://aerofractal.ichimlabs.com/config#report",
       "asset": "Screenshot of the \"What changed\" list"
     },
     {
@@ -113,7 +113,7 @@
       "status": "draft",
       "title": "A Mac window manager that moves nothing when it starts",
       "body": "A six-minute tour of the browser demo. Chapters: docking and the Desktop tile, gaps you can drag, tabs, the camera, and converting an AeroSpace config. It says at the start that there is no download yet and that the source builds with ./build-debug.sh.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "6 min, 16:9, voiceover, real windows plus the browser demo"
     },
     {
@@ -150,7 +150,7 @@
       "gate": "release",
       "status": "draft",
       "body": "Publish short S03. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S03"
     },
     {
@@ -162,7 +162,7 @@
       "gate": "release",
       "status": "draft",
       "body": "Publish short S03. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S03"
     },
     {
@@ -177,7 +177,7 @@
       "write_by_hand_from": [
         "See the Show HN section of LAUNCH_PACK.md. Hacker News does not accept generated or AI-edited text, so the post and every reply are typed by the author."
       ],
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "note": "Keep the day free to answer comments. Do not ask anyone to vote or comment."
     },
     {
@@ -200,7 +200,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S04. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S04"
     },
     {
@@ -214,7 +214,7 @@
       "subreddit": "r/macapps",
       "title": "[OS] aerofractal: free, open-source window manager where windows float until you dock them",
       "body": "Problem: tiling managers rearrange every open window the moment they start, and snapping tools forget the layout as soon as you let go.\n\naerofractal sits between them. Nothing moves at launch. Drag a window to an edge and it docks; the rest keep floating on a Desktop tile that shrinks to fit. Gaps are drag handles, a 400 ms hold makes tabs, and tiles too small to read turn into app icons.\n\nCompared with Rectangle: Rectangle places windows, this keeps a layout and resizes neighbours for you. Compared with AeroSpace, which it is forked from: AeroSpace gives you workspaces and tiles everything; this gives you one layout per display and a camera.\n\nPrice: free, MIT. No accounts and no telemetry. macOS 14 or later, signed and notarized.\n\nI made it, so I am biased. You can try the layout in the browser before installing anything. What breaks for you?",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "30 s recording and two screenshots",
       "note": "One app post per developer every 30 days, and a removed post still uses the slot. Read the live rules first: account age, karma, pricing flair and the trust signal are checked."
     },
@@ -227,7 +227,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S04. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S04"
     },
     {
@@ -241,7 +241,7 @@
       "subreddit": "r/unixporn",
       "title": "[aerofractal] One layout, zoomed instead of switched [OC]",
       "body": "WM: aerofractal, my fork of AeroSpace. Terminal: Ghostty. Font: JetBrains Mono. The config is in the comments.\n\nTwo docked columns, the Desktop between them, and one tab group. The last frames show the camera stepping into the left column.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "Screen recording with at least two different apps besides the terminal",
       "note": "Post a details comment straight away with the config, wallpaper source and font. Confirm on the live sidebar that macOS setups are allowed."
     },
@@ -254,7 +254,7 @@
       "gate": "none",
       "status": "draft",
       "body": "A config fits in a link. Open this one and you get the whole file, with every key ready to press before you copy it.",
-      "link": "https://aerofractal.iglustar.io/config",
+      "link": "https://aerofractal.ichimlabs.com/config",
       "note": "Replace the link with one made by \"Copy link\" on /config. Shell commands are left out of links."
     },
     {
@@ -268,7 +268,7 @@
       "subreddit": "r/macos",
       "title": "I made a free window manager that leaves your windows alone until you dock them",
       "body": "I built a free, open-source window manager for people who want some windows docked and the rest left alone. It moves nothing when it starts. Drag a title bar to an edge to dock, drag a gap to resize two windows together, press one key to see everything.\n\nIt needs the Accessibility permission. Screen Recording is optional and only used to animate windows. It makes no internet connections.\n\nThe layout runs in the browser if you want to try it first. I would like to hear how it behaves next to Stage Manager and on two displays.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "30 s recording",
       "note": "Self-promotion is Saturdays only, by UTC. This date is a Saturday."
     },
@@ -281,7 +281,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S05. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S05"
     },
     {
@@ -293,7 +293,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Tiles in a tight layout get too small to read. Below 240 × 160 points, aerofractal shows the app icon on its own colour instead. Click it and the camera goes in.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "12 s clip of a tile shrinking into an icon"
     },
     {
@@ -317,7 +317,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S05. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S05"
     },
     {
@@ -343,7 +343,7 @@
       "gate": "release",
       "status": "draft",
       "body": "aerofractal is on Product Hunt today. If you use a tiling manager on the Mac, I would like to know what would stop you switching.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "note": "Add the Product Hunt link once it exists."
     },
     {
@@ -355,7 +355,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S06. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S06"
     },
     {
@@ -367,7 +367,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S06. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S06"
     },
     {
@@ -380,7 +380,7 @@
       "status": "draft",
       "title": "Moving from AeroSpace to aerofractal: what your config becomes",
       "body": "Converting a real AeroSpace config, line by line. Chapters: what carries over, workspaces to views, accordions to tabs, why a zero gap becomes ten points, editing a key, and running both managers on one Mac with scripts/wm-switch.",
-      "link": "https://aerofractal.iglustar.io/config",
+      "link": "https://aerofractal.ichimlabs.com/config",
       "asset": "8 min, 16:9, voiceover"
     },
     {
@@ -392,7 +392,7 @@
       "gate": "none",
       "status": "draft",
       "body": "New video: I take a real AeroSpace config through the converter and go over everything it could not keep.",
-      "link": "https://aerofractal.iglustar.io/config",
+      "link": "https://aerofractal.ichimlabs.com/config",
       "note": "Swap the link for the video."
     },
     {
@@ -404,7 +404,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Hold ⌘⇧ and draw a rectangle over the windows you want. The camera fits them. Esc cancels.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "12 s clip of the green framing rectangle"
     },
     {
@@ -416,7 +416,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S07. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S07"
     },
     {
@@ -428,7 +428,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S07. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S07"
     },
     {
@@ -440,7 +440,7 @@
       "gate": "none",
       "status": "draft",
       "body": "aerofractal keeps your layout between restarts without writing window titles to disk. The file holds window IDs and hashed titles, readable only by your user.",
-      "link": "https://aerofractal.iglustar.io/privacy"
+      "link": "https://aerofractal.ichimlabs.com/privacy"
     },
     {
       "day": 22,
@@ -471,7 +471,7 @@
       "gate": "none",
       "status": "draft",
       "body": "`aerofractal list-tree` prints the layout as a tree, so a script can check where every window is before it moves one.",
-      "link": "https://aerofractal.iglustar.io/commands",
+      "link": "https://aerofractal.ichimlabs.com/commands",
       "asset": "Terminal screenshot"
     },
     {
@@ -483,7 +483,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S08. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S08"
     },
     {
@@ -495,7 +495,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S08. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S08"
     },
     {
@@ -536,7 +536,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Question for people on ultrawides: how many windows do you keep open side by side before you give up and switch space?",
-      "link": "https://aerofractal.iglustar.io"
+      "link": "https://aerofractal.ichimlabs.com"
     },
     {
       "day": 25,
@@ -547,7 +547,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S09. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S09"
     },
     {
@@ -573,7 +573,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S09. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S09"
     },
     {
@@ -585,7 +585,7 @@
       "gate": "none",
       "status": "draft",
       "body": "If a pinch or drag ever misbehaves in one app, one line turns the event tap off: gestures.enabled = false. Keys and docking still work.",
-      "link": "https://aerofractal.iglustar.io/guide#config"
+      "link": "https://aerofractal.ichimlabs.com/guide#config"
     },
     {
       "day": 28,
@@ -596,7 +596,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S10. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S10"
     },
     {
@@ -608,7 +608,7 @@
       "gate": "none",
       "status": "draft",
       "body": "Publish short S10. Its script, caption and shots are under shorts.",
-      "link": "https://aerofractal.iglustar.io",
+      "link": "https://aerofractal.ichimlabs.com",
       "asset": "S10"
     },
     {
@@ -620,7 +620,7 @@
       "gate": "release",
       "status": "draft",
       "body": "One month in. Reply with the bug that annoys you most and I will pick the next release from the replies.",
-      "link": "https://aerofractal.iglustar.io"
+      "link": "https://aerofractal.ichimlabs.com"
     },
     {
       "day": 30,
@@ -726,7 +726,7 @@
           "from_s": 15,
           "to_s": 20,
           "shot": "Click Download. The file lands in the Dock.",
-          "on_screen_text": "aerofractal.iglustar.io/config"
+          "on_screen_text": "aerofractal.ichimlabs.com/config"
         }
       ],
       "voiceover": "I pasted my AeroSpace config into a web page. It converted my keys, let me press them, and gave me the file back.",

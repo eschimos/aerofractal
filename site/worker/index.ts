@@ -18,7 +18,7 @@ export interface Env extends ProEnv {
   };
 }
 
-const DEFAULT_SITE_ORIGIN = 'https://aerofractal.iglustar.io';
+const DEFAULT_SITE_ORIGIN = 'https://aerofractal.ichimlabs.com';
 const LEGACY_REDIRECT_HOSTS = new Set(['aerofractal.ichim.me']);
 const MCP_PROTOCOL_VERSION = '2025-03-26';
 

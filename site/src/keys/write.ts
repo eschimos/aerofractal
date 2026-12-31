@@ -20,7 +20,7 @@ export function writeToml(config: KeyConfig): string {
   const { gaps } = config;
   const extra = Object.entries(config.extra);
   const lines = [
-    '# aerofractal config, made at https://aerofractal.iglustar.io/config',
+    '# aerofractal config, made at https://aerofractal.ichimlabs.com/config',
     '# Save as ~/.config/aerofractal/aerofractal.toml or ~/.aerofractal.toml, not both',
     'config-version = 2',
     '',

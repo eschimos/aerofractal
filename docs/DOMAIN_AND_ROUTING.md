@@ -1,13 +1,13 @@
 # aerofractal Domain & Cloudflare Workers Routing
 
-The canonical interactive website and documentation live at `https://aerofractal.iglustar.io` (env-driven via `SITE_URL`). The legacy host `https://aerofractal.ichim.me` stays attached as a Cloudflare custom domain and issues a `301` (`308` for non-GET/HEAD) redirect to `https://aerofractal.iglustar.io` so existing links never break.
+The canonical interactive website and documentation live at `https://aerofractal.ichimlabs.com` (env-driven via `SITE_URL`). The legacy host `https://aerofractal.ichim.me` stays attached as a Cloudflare custom domain and issues a `301` (`308` for non-GET/HEAD) redirect to `https://aerofractal.ichimlabs.com` so existing links never break.
 
 ## 1. Domain & Routing Architecture
 
 | Host / Path | Target | Purpose |
 |---|---|---|
-| `aerofractal.iglustar.io` (canonical `SITE_URL`) | Cloudflare Workers Static Assets (`site/dist`) | Flagship landing page, interactive Fractal Workbench, `/guide`, `/commands`, OpenAPI 3.1, and Streamable HTTP MCP (`/mcp`) |
-| `aerofractal.ichim.me` (legacy redirect) | Same Cloudflare Worker (`301` / `308` → `https://aerofractal.iglustar.io`) | Preserves all previous links and bookmarks |
+| `aerofractal.ichimlabs.com` (canonical `SITE_URL`) | Cloudflare Workers Static Assets (`site/dist`) | Flagship landing page, interactive Fractal Workbench, `/guide`, `/commands`, OpenAPI 3.1, and Streamable HTTP MCP (`/mcp`) |
+| `aerofractal.ichim.me` (legacy redirect) | Same Cloudflare Worker (`301` / `308` → `https://aerofractal.ichimlabs.com`) | Preserves all previous links and bookmarks |
 | GitHub Releases | Signed universal `.dmg` / `.zip` | Notarized macOS release binaries, SHA-256 checksums, Homebrew Cask source |
 
 ## 2. Cloudflare Workers Configuration (`site/wrangler.jsonc`)

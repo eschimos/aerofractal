@@ -16,7 +16,7 @@ The keywords leave out words from the name and subtitle, which Apple already sea
 | Bundle ID | `be.ichim.aerofractal` |
 | Version | `1.0.0` |
 | Categories | Productivity / Utilities |
-| Website and support | https://aerofractal.iglustar.io |
-| Privacy policy | https://aerofractal.iglustar.io/privacy |
+| Website and support | https://aerofractal.ichimlabs.com |
+| Privacy policy | https://aerofractal.ichimlabs.com/privacy |
 | Privacy manifest | `resources/PrivacyInfo.xcprivacy`: nothing collected, no tracking. Apple's required-reason API list does not cover macOS |
 | Account deletion | No account. |

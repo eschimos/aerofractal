@@ -11,7 +11,7 @@ interface Props {
 
 const { title, description, currentPath = '/', noindex = false } = Astro.props;
 
-const siteOrigin = (Astro.site?.origin ?? import.meta.env.SITE_URL ?? 'https://aerofractal.iglustar.io').replace(/\/$/, '');
+const siteOrigin = (Astro.site?.origin ?? import.meta.env.SITE_URL ?? 'https://aerofractal.ichimlabs.com').replace(/\/$/, '');
 const canonicalUrl = new URL(currentPath, siteOrigin).toString();
 const ogImage = new URL('/og-image.webp', siteOrigin).toString();
 const ogImagePng = new URL('/og-image.png', siteOrigin).toString();

@@ -1,8 +1,8 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aerofractal.iglustar.io/sitemap.xml
+Sitemap: https://aerofractal.ichimlabs.com/sitemap.xml
 # Agent & API discovery:
-# https://aerofractal.iglustar.io/llms.txt
-# https://aerofractal.iglustar.io/openapi.json
-# https://aerofractal.iglustar.io/.well-known/mcp.json
+# https://aerofractal.ichimlabs.com/llms.txt
+# https://aerofractal.ichimlabs.com/openapi.json
+# https://aerofractal.ichimlabs.com/.well-known/mcp.json
