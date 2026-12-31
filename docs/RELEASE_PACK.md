@@ -112,7 +112,7 @@ Check SHA-256 against `SHA256SUMS.txt`:
 shasum -a 256 -c SHA256SUMS.txt
 ```
 
-Full setup guide & interactive browser playground: https://aerofractal.iglustar.io
+Full setup guide & interactive browser playground: https://aerofractal.ichimlabs.com
 EOF
 ````
 
@@ -135,7 +135,7 @@ cask "aerofractal" do
       verified: "github.com/eschimos/aerofractal/"
   name "aerofractal"
   desc "Spatial window manager with a living Desktop tile and zooming camera"
-  homepage "https://aerofractal.iglustar.io/"
+  homepage "https://aerofractal.ichimlabs.com/"
 
   livecheck do
     url :url

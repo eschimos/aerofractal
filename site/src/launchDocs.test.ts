@@ -3,7 +3,7 @@ import DIRECTORIES from '../../docs/DIRECTORIES_AND_BACKLINKS.md?raw';
 import PACK from '../../docs/LAUNCH_PACK.md?raw';
 import SOCIAL_TEXT from '../../docs/SOCIAL_30D.json?raw';
 
-const SITE = 'https://aerofractal.iglustar.io';
+const SITE = 'https://aerofractal.ichimlabs.com';
 // Paths only; nothing here is loaded
 const SITE_FILES = Object.keys({ ...import.meta.glob('./pages/*.astro'), ...import.meta.glob('../public/*', { query: '?url' }) });
 const DOC_FILES = Object.keys(import.meta.glob('../../docs/**/*.{md,json}'));

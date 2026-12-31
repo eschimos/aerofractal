@@ -17,15 +17,15 @@ macOS asks for the Accessibility permission on first start. For a universal app 
 
 ## Canonical URLs
 
-- Homepage & Interactive Workbench: https://aerofractal.iglustar.io/
-- Config converter & key simulator (AeroSpace, yabai and skhd to aerofractal.toml, runs in the browser): https://aerofractal.iglustar.io/config
-- Setup & First-Run Guide: https://aerofractal.iglustar.io/guide
-- Commands & URL Scheme Reference: https://aerofractal.iglustar.io/commands
-- Privacy Policy: https://aerofractal.iglustar.io/privacy
-- Terms of Use: https://aerofractal.iglustar.io/terms
-- OpenAPI 3.1 Specification: https://aerofractal.iglustar.io/openapi.json
-- MCP Discovery Document: https://aerofractal.iglustar.io/.well-known/mcp.json
-- Streamable HTTP MCP Endpoint: https://aerofractal.iglustar.io/mcp
+- Homepage & Interactive Workbench: https://aerofractal.ichimlabs.com/
+- Config converter & key simulator (AeroSpace, yabai and skhd to aerofractal.toml, runs in the browser): https://aerofractal.ichimlabs.com/config
+- Setup & First-Run Guide: https://aerofractal.ichimlabs.com/guide
+- Commands & URL Scheme Reference: https://aerofractal.ichimlabs.com/commands
+- Privacy Policy: https://aerofractal.ichimlabs.com/privacy
+- Terms of Use: https://aerofractal.ichimlabs.com/terms
+- OpenAPI 3.1 Specification: https://aerofractal.ichimlabs.com/openapi.json
+- MCP Discovery Document: https://aerofractal.ichimlabs.com/.well-known/mcp.json
+- Streamable HTTP MCP Endpoint: https://aerofractal.ichimlabs.com/mcp
 
 ## Core Architecture
 
@@ -52,4 +52,4 @@ macOS asks for the Accessibility permission on first start. For a universal app 
 
 ## Agent & MCP Capabilities
 
-This site exposes public read-only API routes and a Streamable HTTP MCP server at `POST https://aerofractal.iglustar.io/mcp` with tools `list_commands`, `simulate_layout`, `build_url_scheme`, and `get_macos_preflight`. The interactive web playground also registers WebMCP browser tools via `navigator.modelContext.registerTool` when supported.
+This site exposes public read-only API routes and a Streamable HTTP MCP server at `POST https://aerofractal.ichimlabs.com/mcp` with tools `list_commands`, `simulate_layout`, `build_url_scheme`, and `get_macos_preflight`. The interactive web playground also registers WebMCP browser tools via `navigator.modelContext.registerTool` when supported.

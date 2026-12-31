@@ -8,7 +8,7 @@ Companion files: [SOCIAL_30D.json](SOCIAL_30D.json) (calendar and ten short vide
 
 | Item | State on 24 December 2026 |
 |---|---|
-| Website, playground, config converter | Live at `https://aerofractal.iglustar.io` |
+| Website, playground, config converter | Live at `https://aerofractal.ichimlabs.com` |
 | Source | Public, MIT, 648 unit tests |
 | GitHub Release | None. **This blocks Show HN, Product Hunt, r/macapps and every app directory** |
 | Notarized DMG | Built, but older than the latest fixes in the app. Build a new one before publishing |
@@ -77,7 +77,7 @@ Companion files: [SOCIAL_30D.json](SOCIAL_30D.json) (calendar and ten short vide
 
 ### Domain and pages
 
-- [x] `https://aerofractal.iglustar.io` serves `/`, `/config`, `/guide`, `/commands` and `/privacy`.
+- [x] `https://aerofractal.ichimlabs.com` serves `/`, `/config`, `/guide`, `/commands` and `/privacy`.
 - [x] The old host redirects.
 - [x] `sitemap.xml`, `robots.txt`, `llms.txt`, the OpenAPI file and the MCP endpoint answer.
 - [ ] Repository topics: add `macos-app`, `menubar`, `swift6` and `yabai` (limit 20, six in use).

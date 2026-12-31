@@ -4,18 +4,18 @@ import { handleRequest } from './index';
 
 describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
   it('serves /robots.txt directly with User-agent, Allow, and Sitemap directives', async () => {
-    const res = await handleRequest(new Request('https://aerofractal.iglustar.io/robots.txt'));
+    const res = await handleRequest(new Request('https://aerofractal.ichimlabs.com/robots.txt'));
     expect(res.status).toBe(200);
     expect(res.headers.get('content-type')).toContain('text/plain');
     expect(res.headers.get('strict-transport-security')).toContain('max-age=');
     const body = await res.text();
     expect(body).toContain('User-agent: *');
     expect(body).toContain('Allow: /');
-    expect(body).toContain('Sitemap: https://aerofractal.iglustar.io/sitemap.xml');
+    expect(body).toContain('Sitemap: https://aerofractal.ichimlabs.com/sitemap.xml');
   });
 
   it('serves valid OpenAPI 3.1 JSON with all security headers', async () => {
-    const res = await handleRequest(new Request('https://aerofractal.iglustar.io/openapi.json'));
+    const res = await handleRequest(new Request('https://aerofractal.ichimlabs.com/openapi.json'));
     expect(res.status).toBe(200);
     expect(res.headers.get('strict-transport-security')).toContain('max-age=');
     expect(res.headers.get('x-frame-options')).toBe('DENY');
@@ -28,16 +28,16 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
   });
 
   it('serves /.well-known/mcp.json discovery metadata', async () => {
-    const res = await handleRequest(new Request('https://aerofractal.iglustar.io/.well-known/mcp.json'));
+    const res = await handleRequest(new Request('https://aerofractal.ichimlabs.com/.well-known/mcp.json'));
     expect(res.status).toBe(200);
     const body = (await res.json()) as { endpoint: string; transport: string; tools: unknown[] };
-    expect(body.endpoint).toBe('https://aerofractal.iglustar.io/mcp');
+    expect(body.endpoint).toBe('https://aerofractal.ichimlabs.com/mcp');
     expect(body.transport).toBe('streamable-http');
     expect(body.tools.length).toBeGreaterThanOrEqual(4);
   });
 
   it('returns clean JSON 404 on GET /api/__nonexistent__ and fail-closed 401 on mutating /api/* writes', async () => {
-    const notFound = await handleRequest(new Request('https://aerofractal.iglustar.io/api/__nonexistent__'));
+    const notFound = await handleRequest(new Request('https://aerofractal.ichimlabs.com/api/__nonexistent__'));
     expect(notFound.status).toBe(404);
     expect(notFound.headers.get('content-type')).toContain('application/json');
     const nfBody = (await notFound.json()) as { error: string; path: string };
@@ -45,14 +45,14 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
     expect(nfBody.path).toBe('/api/__nonexistent__');
 
     const unauth = await handleRequest(
-      new Request('https://aerofractal.iglustar.io/api/presets', { method: 'POST', body: '{}' }),
+      new Request('https://aerofractal.ichimlabs.com/api/presets', { method: 'POST', body: '{}' }),
     );
     expect(unauth.status).toBe(401);
   });
 
   it('handles Streamable HTTP MCP initialize, tools/list, and tools/call', async () => {
     const initRes = await handleRequest(
-      new Request('https://aerofractal.iglustar.io/mcp', {
+      new Request('https://aerofractal.ichimlabs.com/mcp', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'initialize', params: {} }),
@@ -63,7 +63,7 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
     expect(initBody.result.serverInfo.name).toBe('aerofractal');
 
     const listRes = await handleRequest(
-      new Request('https://aerofractal.iglustar.io/mcp', {
+      new Request('https://aerofractal.ichimlabs.com/mcp', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ jsonrpc: '2.0', id: 2, method: 'tools/list' }),
@@ -73,7 +73,7 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
     expect(listBody.result.tools.map((t) => t.name)).toContain('simulate_layout');
 
     const callRes = await handleRequest(
-      new Request('https://aerofractal.iglustar.io/mcp', {
+      new Request('https://aerofractal.ichimlabs.com/mcp', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -89,7 +89,7 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
     expect(callBody.result.structuredContent.command).toBe('open aerofractal://view/3');
 
     const simRes = await handleRequest(
-      new Request('https://aerofractal.iglustar.io/mcp', {
+      new Request('https://aerofractal.ichimlabs.com/mcp', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -104,7 +104,7 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
     expect(simBody.result.structuredContent.listTree).toContain('tabs');
 
     const notifyRes = await handleRequest(
-      new Request('https://aerofractal.iglustar.io/mcp', {
+      new Request('https://aerofractal.ichimlabs.com/mcp', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' }),
@@ -113,7 +113,7 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
     expect(notifyRes.status).toBe(202);
 
     const pingRes = await handleRequest(
-      new Request('https://aerofractal.iglustar.io/mcp', {
+      new Request('https://aerofractal.ichimlabs.com/mcp', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ jsonrpc: '2.0', id: 5, method: 'ping' }),
@@ -121,24 +121,24 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
     );
     expect(pingRes.status).toBe(200);
 
-    const badGet = await handleRequest(new Request('https://aerofractal.iglustar.io/mcp', { method: 'GET' }));
+    const badGet = await handleRequest(new Request('https://aerofractal.ichimlabs.com/mcp', { method: 'GET' }));
     expect(badGet.status).toBe(405);
   });
 
   it('serves /api/commands, /api/preflight-defaults, and validates /api/layout/simulate', async () => {
-    const cmdRes = await handleRequest(new Request('https://aerofractal.iglustar.io/api/commands?q=zoom'));
+    const cmdRes = await handleRequest(new Request('https://aerofractal.ichimlabs.com/api/commands?q=zoom'));
     expect(cmdRes.status).toBe(200);
     const cmdBody = (await cmdRes.json()) as { count: number; commands: { name: string }[] };
     expect(cmdBody.count).toBeGreaterThanOrEqual(4);
 
-    const pfRes = await handleRequest(new Request('https://aerofractal.iglustar.io/api/preflight-defaults'));
+    const pfRes = await handleRequest(new Request('https://aerofractal.ichimlabs.com/api/preflight-defaults'));
     expect(pfRes.status).toBe(200);
     const pfBody = (await pfRes.json()) as { conflicts: unknown[]; shellFixSnippet: string };
     expect(pfBody.conflicts.length).toBeGreaterThanOrEqual(5);
     expect(pfBody.shellFixSnippet).toContain('AppleActionOnDoubleClick');
 
     const okSim = await handleRequest(
-      new Request('https://aerofractal.iglustar.io/api/layout/simulate', {
+      new Request('https://aerofractal.ichimlabs.com/api/layout/simulate', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ preset: 'nested-tabs', viewport: { width: 1280, height: 800 } }),
@@ -149,7 +149,7 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
     expect(okSimBody.listTree).toContain('tabs');
 
     const badSim = await handleRequest(
-      new Request('https://aerofractal.iglustar.io/api/layout/simulate', {
+      new Request('https://aerofractal.ichimlabs.com/api/layout/simulate', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ preset: 'does-not-exist' }),
@@ -161,7 +161,7 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
   it('caches the social card in both formats for a day', async () => {
     const ASSETS = { fetch: async () => new Response('image') };
     for (const path of ['/og-image.webp', '/og-image.png']) {
-      const res = await handleRequest(new Request(`https://aerofractal.iglustar.io${path}`), { ASSETS });
+      const res = await handleRequest(new Request(`https://aerofractal.ichimlabs.com${path}`), { ASSETS });
       expect(res.headers.get('cache-control')).toContain('max-age=86400');
     }
   });
@@ -170,7 +170,7 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
     const ASSETS = { fetch: async () => new Response('0123456789', { headers: { 'Content-Type': 'video/mp4' } }) };
     const get = (range?: string) =>
       handleRequest(
-        new Request('https://aerofractal.iglustar.io/samples/demo.mp4', { headers: range ? { Range: range } : {} }),
+        new Request('https://aerofractal.ichimlabs.com/samples/demo.mp4', { headers: range ? { Range: range } : {} }),
         { ASSETS },
       );
     for (const [range, body, contentRange] of [
@@ -196,17 +196,17 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
     }
   });
 
-  it('redirects legacy aerofractal.ichim.me requests to canonical https://aerofractal.iglustar.io', async () => {
+  it('redirects legacy aerofractal.ichim.me requests to canonical https://aerofractal.ichimlabs.com', async () => {
     const getRes = await handleRequest(new Request('https://aerofractal.ichim.me/guide?tab=cli'));
     expect(getRes.status).toBe(301);
-    expect(getRes.headers.get('location')).toBe('https://aerofractal.iglustar.io/guide?tab=cli');
+    expect(getRes.headers.get('location')).toBe('https://aerofractal.ichimlabs.com/guide?tab=cli');
     expect(getRes.headers.get('strict-transport-security')).toContain('max-age=');
 
     const postRes = await handleRequest(
       new Request('https://aerofractal.ichim.me/mcp', { method: 'POST', body: '{}' }),
     );
     expect(postRes.status).toBe(308);
-    expect(postRes.headers.get('location')).toBe('https://aerofractal.iglustar.io/mcp');
+    expect(postRes.headers.get('location')).toBe('https://aerofractal.ichimlabs.com/mcp');
   });
 
   it('supports env-driven SITE_URL override for custom domain cutovers', async () => {
@@ -235,7 +235,7 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
 
   it('rejects null/non-object JSON payloads cleanly, handles generic MCP notifications, and sets immutable cache on /_astro/*', async () => {
     const nullMcp = await handleRequest(
-      new Request('https://aerofractal.iglustar.io/mcp', {
+      new Request('https://aerofractal.ichimlabs.com/mcp', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: 'null',
@@ -246,7 +246,7 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
     expect(nullMcpBody.error.code).toBe(-32600);
 
     const cancelNotif = await handleRequest(
-      new Request('https://aerofractal.iglustar.io/mcp', {
+      new Request('https://aerofractal.ichimlabs.com/mcp', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ jsonrpc: '2.0', method: 'notifications/cancelled', params: { requestId: 1 } }),
@@ -255,7 +255,7 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
     expect(cancelNotif.status).toBe(202);
 
     const nullSim = await handleRequest(
-      new Request('https://aerofractal.iglustar.io/api/layout/simulate', {
+      new Request('https://aerofractal.ichimlabs.com/api/layout/simulate', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: 'null',
@@ -264,21 +264,21 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
     expect(nullSim.status).toBe(400);
 
     const assetEnv = {
-      SITE_URL: 'https://aerofractal.iglustar.io',
+      SITE_URL: 'https://aerofractal.ichimlabs.com',
       ASSETS: { fetch: async () => new Response('console.log(1)', { status: 200, headers: { 'Content-Type': 'text/javascript' } }) },
     };
-    const hashed = await handleRequest(new Request('https://aerofractal.iglustar.io/_astro/app.abc123.js'), assetEnv);
+    const hashed = await handleRequest(new Request('https://aerofractal.ichimlabs.com/_astro/app.abc123.js'), assetEnv);
     expect(hashed.headers.get('cache-control')).toBe('public, max-age=31536000, immutable');
   });
 
   it('answers GET /api/health with 200 JSON and refuses writes', async () => {
-    const res = await handleRequest(new Request('https://aerofractal.iglustar.io/api/health'));
+    const res = await handleRequest(new Request('https://aerofractal.ichimlabs.com/api/health'));
     expect(res.status).toBe(200);
     expect(res.headers.get('content-type')).toContain('application/json');
     expect(res.headers.get('cache-control')).toBe('no-store');
     expect(await res.json()).toEqual({ ok: true, service: 'aerofractal' });
 
-    const post = await handleRequest(new Request('https://aerofractal.iglustar.io/api/health', { method: 'POST' }));
+    const post = await handleRequest(new Request('https://aerofractal.ichimlabs.com/api/health', { method: 'POST' }));
     expect(post.status).toBe(405);
   });
 
@@ -294,7 +294,7 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
       },
     };
     const get = (path: string, init: RequestInit = {}) =>
-      handleRequest(new Request(`https://aerofractal.iglustar.io${path}`, { headers: { 'CF-Connecting-IP': '192.0.2.7' }, ...init }), env);
+      handleRequest(new Request(`https://aerofractal.ichimlabs.com${path}`, { headers: { 'CF-Connecting-IP': '192.0.2.7' }, ...init }), env);
     for (const res of [await get('/api/commands'), await get('/api/lead', { method: 'POST' }), await get('/mcp', { method: 'POST' })]) {
       expect(res.status).toBe(429);
       expect(res.headers.get('retry-after')).toBe('60');
@@ -305,7 +305,7 @@ describe('aerofractal Cloudflare Worker (OpenAPI, MCP, API & security)', () => {
   });
 
   it('serves llms.txt with source install steps, equal to the static copy', async () => {
-    const body = await (await handleRequest(new Request('https://aerofractal.iglustar.io/llms.txt'))).text();
+    const body = await (await handleRequest(new Request('https://aerofractal.ichimlabs.com/llms.txt'))).text();
     expect(body).toContain('git clone https://github.com/eschimos/aerofractal.git');
     expect(body).not.toMatch(/coming soon/i);
     expect(LLMS_TXT.trim()).toBe(body.trim());

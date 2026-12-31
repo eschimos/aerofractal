@@ -5,7 +5,7 @@
   "compatibility_date": "2026-12-01",
   "workers_dev": false,
   "vars": {
-    "SITE_URL": "https://aerofractal.iglustar.io"
+    "SITE_URL": "https://aerofractal.ichimlabs.com"
   },
   // The Pro waitlist. The first deploy creates the database from its name.
   "d1_databases": [{ "binding": "DB", "database_name": "aerofractal-waitlist" }],
@@ -19,7 +19,7 @@
   },
   "routes": [
     {
-      "pattern": "aerofractal.iglustar.io",
+      "pattern": "aerofractal.ichimlabs.com",
       "custom_domain": true
     },
     {

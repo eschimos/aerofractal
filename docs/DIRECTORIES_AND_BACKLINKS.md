@@ -9,11 +9,11 @@ Launch texts for Show HN, Product Hunt and Reddit are in [LAUNCH_PACK.md](LAUNCH
 | Field | Value |
 |---|---|
 | Name | aerofractal |
-| Website | `https://aerofractal.iglustar.io` |
-| Config converter | `https://aerofractal.iglustar.io/config` |
-| Guide | `https://aerofractal.iglustar.io/guide` |
-| Commands | `https://aerofractal.iglustar.io/commands` |
-| Privacy | `https://aerofractal.iglustar.io/privacy` |
+| Website | `https://aerofractal.ichimlabs.com` |
+| Config converter | `https://aerofractal.ichimlabs.com/config` |
+| Guide | `https://aerofractal.ichimlabs.com/guide` |
+| Commands | `https://aerofractal.ichimlabs.com/commands` |
+| Privacy | `https://aerofractal.ichimlabs.com/privacy` |
 | Source | `https://github.com/eschimos/aerofractal` |
 | Licence and price | MIT, free |
 | Requires | macOS 14 or later, Apple silicon or Intel |
@@ -73,9 +73,9 @@ Edit `applications.json` only, in alphabetical order by title. The description e
   "categories": ["window-management", "menubar", "utilities"],
   "repo_url": "https://github.com/eschimos/aerofractal",
   "title": "aerofractal",
-  "icon_url": "https://aerofractal.iglustar.io/icon.png",
-  "screenshots": ["https://aerofractal.iglustar.io/og-image.png"],
-  "official_site": "https://aerofractal.iglustar.io",
+  "icon_url": "https://aerofractal.ichimlabs.com/icon.png",
+  "screenshots": ["https://aerofractal.ichimlabs.com/og-image.png"],
+  "official_site": "https://aerofractal.ichimlabs.com",
   "languages": ["swift"]
 }
 ```
@@ -104,7 +104,7 @@ Contacts are on the About page; there is no form. They test apps themselves and 
 >
 > When it starts, nothing moves. You dock the windows you want by dragging them to an edge, and the rest keep floating on the Desktop. In place of Spaces there is one layout per display that you zoom into, by keyboard or by pinching.
 >
-> You can try the layout in your browser at https://aerofractal.iglustar.io. A signed and notarized build is here: [private link].
+> You can try the layout in your browser at https://aerofractal.ichimlabs.com. A signed and notarized build is here: [private link].
 >
 > It is a fork of AeroSpace by Nikita Bobko, and it asks for the Accessibility permission. Screen Recording is optional and only used for animation.
 >
@@ -121,7 +121,7 @@ Contacts are on the About page; there is no form. They test apps themselves and 
 
 Details comment:
 
-> WM: aerofractal, my fork of AeroSpace (MIT). Terminal: Ghostty. Font: JetBrains Mono. Config: [link made with “Copy link” on https://aerofractal.iglustar.io/config]. Wallpaper: [source].
+> WM: aerofractal, my fork of AeroSpace (MIT). Terminal: Ghostty. Font: JetBrains Mono. Config: [link made with “Copy link” on https://aerofractal.ichimlabs.com/config]. Wallpaper: [source].
 
 ## 7. DevHunt
 
@@ -154,7 +154,7 @@ The cask file is in [RELEASE_PACK.md](RELEASE_PACK.md).
 >
 > I made an MIT fork called aerofractal that tries a different model: no workspaces, one layout per display, and a Desktop tile where windows float until you dock them. A camera zooms through the layout.
 >
-> It has its own bundle ID, socket and config path, so both can be installed, and `scripts/wm-switch` in the repository switches between them. There is a page that shows what an AeroSpace config turns into, including what it can’t keep: https://aerofractal.iglustar.io/config
+> It has its own bundle ID, socket and config path, so both can be installed, and `scripts/wm-switch` in the repository switches between them. There is a page that shows what an AeroSpace config turns into, including what it can’t keep: https://aerofractal.ichimlabs.com/config
 >
 > Source: https://github.com/eschimos/aerofractal
 
@@ -166,7 +166,7 @@ macOS Apps subforum. Needs the release. Read the forum’s self-promotion rules 
 
 > I made aerofractal, a free and open-source window manager for macOS 14 and later. It moves nothing when it starts. Drag a window to an edge to dock it, drag a gap to resize two windows, hold one over another to make tabs, and zoom into any part of the layout.
 >
-> Try it in the browser first: https://aerofractal.iglustar.io
+> Try it in the browser first: https://aerofractal.ichimlabs.com
 > Source: https://github.com/eschimos/aerofractal
 >
 > It is a fork of AeroSpace and keeps System Integrity Protection on.
